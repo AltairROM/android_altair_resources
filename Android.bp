@@ -5,15 +5,8 @@
 
 android_library {
     name: "com.altair.resources",
-    defaults: [
-        "SettingsLibDefaults",
-    ],
 
     resource_dirs: ["res"],
 
-    static_libs: [
-        "androidx.core_core",
-        "androidx.preference_preference",
-    ],
     sdk_version: "current",
 }
